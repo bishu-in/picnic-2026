@@ -13,7 +13,7 @@ const escapeHtml=s=>String(s??'').replace(/[&<>"']/g,c=>({
 '<':'<',
 '>':'>',
 '"':'"',
-"'":'''
+"'":'&#39;'
 }[c]));
 
 function App(){
