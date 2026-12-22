@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.workers.bishu_in.picnic_2026.twa",
+        "sha256_cert_fingerprints": ["84:D9:B1:EA:A1:43:20:89:95:9F:4A:F8:DD:17:F6:4C:4C:CC:1E:23:57:74:AC:0A:80:A7:4F:45:A8:75:85:F9"]
+      }
+    }]
